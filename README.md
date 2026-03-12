@@ -1,4 +1,4 @@
-# Auto-Translate NPM Package
+# Multi-Lingual Support
 
 A powerful, dynamic multi-lingual translation package that provides an "auto-translate" widget for React applications and an Express middleware for integration with LibreTranslate.
 
@@ -13,7 +13,7 @@ A powerful, dynamic multi-lingual translation package that provides an "auto-tra
 ## Installation
 
 ```bash
-npm install multi-lingual-npm-package
+npm install multi-lingual-support
 ```
 
 ## Backend Usage (Express)
@@ -22,7 +22,7 @@ Mount the translation middleware to your Express app:
 
 ```typescript
 import express from 'express';
-import { createAutoTranslateMiddleware } from 'multi-lingual-npm-package';
+import { createAutoTranslateMiddleware } from 'multi-lingual-support';
 
 const app = express();
 app.use(express.json());

@@ -1,5 +1,5 @@
 {
-  "name": "multi-lingual-npm-package",
+  "name": "multi-lingual-support",
   "version": "1.0.0",
   "description": "A dynamic multi-lingual translation package for React and Express.",
   "main": "./dist/index.js",
@@ -21,7 +21,7 @@
     "libretranslate",
     "express"
   ],
-  "author": "Antigravity",
+  "author": "vishnunpoojary",
   "license": "MIT",
   "peerDependencies": {
     "express": ">=4",
